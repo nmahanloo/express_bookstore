@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Updated Book",
+  "type": "object",
+  "properties": {
+    "amazon_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "author": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "pages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    }
+  },
+  "required": [
+    "author",
+    "language",
+    "pages",
+    "title",
+    "year"
+  ],
+  "additionalProperties": false
+}
